@@ -1,0 +1,9 @@
+Requirements:
+
+Python installed
+tkinter
+instaloader
+pytube
+
+Installation:
+pip install instaloader pytube
